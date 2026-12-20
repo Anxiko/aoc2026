@@ -1,4 +1,4 @@
-import { Part, Solver } from "../types";
+import type { Part, Solver } from "../types";
 
 type Id = number;
 

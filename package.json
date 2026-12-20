@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Advent of Code 2026 solutions in TypeScript",
   "license": "ISC",
-  "author": "",
+  "author": "Joaquín",
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
@@ -12,9 +12,10 @@
     "test": "test"
   },
   "devDependencies": {
+    "@biomejs/biome": "^2.6.11",
     "@types/node": "^26.6.11",
     "tsx": "^4.23.15",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "vitest": "^5.1.2"
   }
 }
