@@ -5,3 +5,9 @@ export const countFrequencies = <T>(elements: T[]): Map<T, number> => {
 		new Map(),
 	);
 };
+
+export const isNonNullishArray = <T>(
+	elements: T[],
+): elements is NonNullable<T>[] => {
+	return elements.every((e) => e !== null);
+};
