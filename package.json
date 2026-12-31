@@ -8,6 +8,7 @@
   "main": "index.js",
   "scripts": {
     "solve": "tsx src/index.ts",
+    "format": "biome format --write .",
     "typecheck": "tsc --noEmit",
     "test": "test"
   },
