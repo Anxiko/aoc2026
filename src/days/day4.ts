@@ -50,6 +50,10 @@ const findShortestPeriod = (program: Program): number => {
 	throw new Error("Found no valid program period");
 };
 
+const combinePrograms = (programs: Program[]): Program => {
+	return programs.flat();
+};
+
 export const solve: Solver = (part: Part, lines: string[]) => {
 	const programs = parse(lines);
 
@@ -57,7 +61,9 @@ export const solve: Solver = (part: Part, lines: string[]) => {
 		case "part1": {
 			return programs.map(findShortestPeriod).reduce((l, r) => l + r, 0);
 		}
-		case "part2":
-			throw new Error("Not implemented");
+		case "part2": {
+			const combinedProgram = combinePrograms(programs);
+			return findShortestPeriod(combinedProgram);
+		}
 	}
 };
